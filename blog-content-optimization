@@ -1,0 +1,24 @@
+blog-content-optimization/
+│
+├── README.md
+├── requirements.txt
+├── .env.example
+│
+├── app/
+│   ├── main.py
+│   ├── analyzer.py
+│   ├── content_optimizer.py
+│   └── keyword_analyzer.py
+│
+├── modules/
+│   ├── seo_score.py
+│   ├── readability.py
+│   ├── keyword_density.py
+│   ├── heading_analysis.py
+│   ├── meta_optimizer.py
+│   ├── internal_links.py
+│   └── content_gaps.py
+│
+├── reports/
+├── prompts/
+└── tests/
